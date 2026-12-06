@@ -57,6 +57,7 @@ favourite books.
 
 ## Project Structure
 
+```text
 LUMORA/
 ├── index.html
 ├── pages/
@@ -75,6 +76,7 @@ LUMORA/
 │   └── requirements.md
 ├── README.md
 └── .gitignore
+```
 
 ## API Used
 
