@@ -1,0 +1,295 @@
+/* LUMORA — RESPONSIVE STYLESHEET*/
+
+/* LARGE TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1024px) {
+
+    .book-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .genre-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .featured-section,
+    .genres-section,
+    .explore-results,
+    .filter-section,
+    .favourites-section {
+        padding: 40px 0;
+    }
+}
+
+/* TABLETS*/
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 92%;
+        min-height: 70px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .page-container {
+        width: 92%;
+        padding-top: 35px;
+    }
+
+    .page-hero h1 {
+        font-size: 34px;
+    }
+
+    .book-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .genre-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-heading h2,
+    .filter-section h2 {
+        font-size: 28px;
+    }
+
+    .book-details {
+        grid-template-columns: 220px 1fr;
+        gap: 25px;
+        padding: 22px;
+    }
+
+    .book-details h1 {
+        font-size: 32px;
+    }
+}
+
+/* MOBILE PHONES*/
+
+@media (max-width: 480px) {
+
+    .navbar {
+        min-height: auto;
+        padding: 14px 0;
+
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .theme-toggle {
+        width: 38px;
+        height: 38px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+
+        justify-content: center;
+        gap: 26px;
+
+        padding-top: 10px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 60px 16px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-subtitle,
+    .section-subtitle {
+        font-size: 11px;
+    }
+
+    .search-form {
+        min-height: 50px;
+        gap: 4px;
+        padding: 5px;
+    }
+
+    .search-form input {
+        padding: 0 9px;
+        font-size: 12px;
+    }
+
+    .search-form button {
+        padding: 0 13px;
+        font-size: 13px;
+    }
+
+    .page-container {
+        width: 92%;
+        padding: 25px 0 50px;
+    }
+
+    .page-hero {
+        padding: 40px 10px;
+    }
+
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+    .page-hero p {
+        font-size: 14px;
+    }
+
+    .featured-section,
+    .genres-section,
+    .explore-results,
+    .filter-section,
+    .favourites-section {
+        width: 92%;
+        padding: 35px 0;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-heading h2,
+    .filter-section h2 {
+        font-size: 26px;
+    }
+
+    .book-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .book-card {
+        padding: 8px;
+    }
+
+    .book-card h3 {
+        font-size: 18px;
+    }
+
+    .book-card .book-author {
+        font-size: 12px;
+    }
+
+    .book-card-actions {
+        flex-direction: column;
+    }
+
+    .book-card-actions a,
+    .book-card-actions button {
+        width: 100%;
+        min-height: 36px;
+        font-size: 12px;
+    }
+
+    .genre-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .genre-card {
+        min-height: 65px;
+        padding: 10px;
+        font-size: 19px;
+    }
+
+    .book-details {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 18px;
+    }
+
+    .book-details img {
+        width: min(230px, 100%);
+        margin: auto;
+    }
+
+    .book-details h1 {
+        font-size: 30px;
+    }
+
+    .site-footer {
+        padding: 35px 15px;
+    }
+
+    .footer-logo {
+        font-size: 28px;
+    }
+}
+
+/* VERY SMALL MOBILE PHONES */
+
+@media (max-width: 350px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-form input {
+        font-size: 11px;
+    }
+
+    .search-form button {
+        padding: 0 9px;
+    }
+}
