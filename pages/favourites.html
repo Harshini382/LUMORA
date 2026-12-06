@@ -3,32 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Your personal collection of favourite books on LUMORA.">
     <title>My Library | LUMORA</title>
 
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
 </head>
-
 <body>
 
-    <header class="navbar">
-        <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">LUMORA</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="favourites.html" class="active">My Library</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                ☾
+            </button>
+        </nav>
     </header>
 
-    <main>
-        <section class="favourites-section">
-            <h1>My Library</h1>
+    <main class="page-container">
 
-            <div id="favourites-list" class="book-grid">
-                <!-- Saved books -->
+        <section class="page-hero">
+            <p class="section-subtitle">YOUR PERSONAL COLLECTION</p>
+            <h1>My Library</h1>
+            <p>All your favourite stories, gathered in one place.</p>
+        </section>
+
+        <section class="favourites-section">
+            <div class="section-heading">
+                <h2>Your Favourite Books</h2>
+                <p id="favourites-count">0 books saved</p>
+            </div>
+
+            <div id="favourites-container" class="book-grid">
+                <p class="empty-message">
+                    Your library is waiting for its first story.
+                    Explore books and save the ones you love!
+                </p>
             </div>
         </section>
+
     </main>
 
-    <footer>
-        <!-- Footer -->
+    <footer class="site-footer">
+        <a href="../index.html" class="footer-logo">LUMORA</a>
+        <p>Every book hides a little magic.</p>
+        <p class="copyright">&copy; 2026 LUMORA. All rights reserved.</p>
     </footer>
 
+    <script src="../js/api.js" defer></script>
+    <script src="../js/storage.js" defer></script>
     <script src="../js/app.js" defer></script>
 
 </body>
