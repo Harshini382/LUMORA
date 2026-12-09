@@ -33,7 +33,7 @@ Add your actual application screenshots in the `images` folder and update these 
 ![LUMORA Explore](images/explore.jpg)
 
 ### My Favourites
-![LUMORA Favourites](images/favourites.jpg)
+![LUMORA Favourites](images/favorites.jpg)
 
 ## Technologies Used
 
