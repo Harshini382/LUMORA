@@ -1,15 +1,14 @@
-# LUMORA — Every Book Hides a Little Magic
+# LUMORA — Every Book Hides a Little Magic 🪄
 
-LUMORA is a responsive book discovery web application that helps readers
-discover books, explore different genres, search for stories and save
-their favourite books in one place.
+LUMORA is a responsive book discovery web application that helps readers discover books, explore different genres, search for stories and save their favourite books in one place.
+
+## Live Demo
+
+**[Explore LUMORA](https://harshini382.github.io/LUMORA/)**
 
 ## About the Project
 
-Finding a book that matches your interests can sometimes be difficult.
-LUMORA provides a simple and elegant platform where readers can search
-for books, explore categories and maintain their own collection of
-favourite books.
+Finding a book that matches your interests can sometimes be difficult. LUMORA provides a simple and elegant platform where readers can search for books, explore categories and maintain their own collection of favourite books.
 
 ## Features
 
@@ -21,6 +20,20 @@ favourite books.
 - Store favourites using browser localStorage.
 - Switch between light and dark themes.
 - Responsive layout for desktop, tablet and mobile devices.
+- Loading, empty and error states for book searches.
+
+## Screenshots
+
+Add your actual application screenshots in the `images` folder and update these paths if your filenames differ.
+
+### Homepage
+![LUMORA Homepage](images/homepage.jpg)
+
+### Explore Books
+![LUMORA Explore](images/explore.jpg)
+
+### My Favourites
+![LUMORA Favourites](images/favourites.jpg)
 
 ## Technologies Used
 
@@ -36,19 +49,19 @@ favourite books.
 
 ### Vintage Library — Light Theme
 
-- Warm Ivory: #F7F0E3
-- Dark Brown: #30251F
-- Leather Brown: #704B35
-- Antique Gold: #B58A5A
-- Parchment: #DCC9A5
+- Warm Ivory: `#F7F0E3`
+- Dark Brown: `#30251F`
+- Leather Brown: `#704B35`
+- Antique Gold: `#B58A5A`
+- Parchment: `#DCC9A5`
 
 ### Deep Night — Dark Theme
 
-- Midnight Plum: #160D12
-- Burgundy Wine: #47040A
-- Deep Burgundy: #681923
-- Antique Gold: #C49A63
-- Warm Ivory: #F3E8DC
+- Midnight Plum: `#160D12`
+- Burgundy Wine: `#47040A`
+- Deep Burgundy: `#681923`
+- Antique Gold: `#C49A63`
+- Warm Ivory: `#F3E8DC`
 
 ## Typography
 
@@ -82,33 +95,42 @@ LUMORA/
 
 LUMORA uses the Open Library API to retrieve book information.
 
-API documentation:
-https://openlibrary.org/developers/api
-
-Search API:
-https://openlibrary.org/search.json
-
-Cover API:
-https://covers.openlibrary.org/
+- API documentation: https://openlibrary.org/developers/api
+- Search API: https://openlibrary.org/search.json
+- Cover API: https://covers.openlibrary.org/
 
 ## How to Run the Project
 
 1. Clone or download the LUMORA repository.
 2. Open the project folder in Visual Studio Code.
 3. Install the Live Server extension if it is not already installed.
-4. Right-click index.html.
-5. Select Open with Live Server.
+4. Right-click `index.html`.
+5. Select **Open with Live Server**.
 6. Explore books using the search bar and genre filters.
 
-An internet connection is required to retrieve book information and
-cover images from Open Library.
+An internet connection is required to retrieve book information and cover images from Open Library.
 
 ## Data Storage
 
-Favourite books and theme preferences are stored in the browser's
-localStorage.
+Favourite books and theme preferences are stored in the browser's `localStorage`.
 
 The application does not require a backend server or database.
+
+## Testing
+
+The following application behaviours have been manually tested:
+
+| Test scenario | Expected result |
+|---|---|
+| Search for a book | Matching books are displayed |
+| Search for an unavailable title | No-books-found message appears |
+| Disconnect internet and search | Error message appears |
+| Load search results on a slow connection | Loading message appears |
+| Add a book to favourites | Book is saved |
+| Open the favourites page | Saved books are displayed |
+| Refresh the browser | Saved favourites remain available |
+| Open the application on mobile | Layout fits the mobile screen |
+| Check browser Console during testing | No visible errors observed |
 
 ## Future Improvements
 
@@ -121,7 +143,11 @@ The application does not require a backend server or database.
 
 ## Developer
 
-Developed as a project for HackGeniX.
+Developed as a final project for HackGeniX.
+
+Developed By Harshini G.
+
+GitHub Repository: https://github.com/Harshini382/LUMORA
 
 ## Acknowledgements
 
@@ -130,4 +156,4 @@ Developed as a project for HackGeniX.
 
 ---
 
-LUMORA — Every book hides a little magic.
+**LUMORA — Every book hides a little magic.**
