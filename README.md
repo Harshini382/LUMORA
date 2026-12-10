@@ -132,6 +132,12 @@ The following application behaviours have been manually tested:
 | Open the application on mobile | Layout fits the mobile screen |
 | Check browser Console during testing | No visible errors observed |
 
+## Lighthouse Report
+
+LUMORA was evaluated using Lighthouse.
+![LUMORA Lighthouse](images/Lighthouse.jpg)
+
+
 ## Future Improvements
 
 - Recently viewed books.
